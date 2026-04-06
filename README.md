@@ -8,11 +8,11 @@
                                                       __/ |      
                                                      |___/ 
 ```
-Author: Maurício Molinari
-Projeto: Nébula Design
-Date: 2026-04-06
-Version: 1.0.0
-License: MIT   
+* Author: Maurício Molinari
+* Projeto: Nébula Design
+* Date: 2026-04-06
+* Version: 1.0.0
+* License: MIT   
 
 # Nébula Design
 
