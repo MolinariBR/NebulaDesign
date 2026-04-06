@@ -1,5 +1,4 @@
---- text
-
+```text
   _   _      _           _         _____           _             
  | \ | |    | |         | |       |  __ \         (_)            
  |  \| | ___| |__  _   _| | __ _  | |  | | ___ ___ _  __ _ _ __  
@@ -8,13 +7,12 @@
  |_| \_|\___|_.__/ \__,_|_|\__,_| |_____/ \___|___/_|\__, |_| |_|
                                                       __/ |      
                                                      |___/ 
+```
 Author: Maurício Molinari
 Projeto: Nébula Design
 Date: 2026-04-06
 Version: 1.0.0
-License: MIT      
----
-
+License: MIT   
 
 # Nébula Design
 
