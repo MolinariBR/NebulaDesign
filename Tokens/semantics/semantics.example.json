@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "layer": "semantics",
+    "purpose": "Template de referência para tokens semânticos",
+    "note": "Mapeia intenção de uso para primitivos."
+  },
+  "semantics": {
+    "surface": {
+      "page": { "value": "{primitives.color.neutral.0}", "type": "color" },
+      "panel": { "value": "{primitives.color.neutral.0}", "type": "color" }
+    },
+    "text": {
+      "primary": { "value": "{primitives.color.neutral.900}", "type": "color" }
+    },
+    "space": {
+      "inset.md": { "value": "{primitives.space.16}", "type": "dimension" },
+      "gap.sm": { "value": "{primitives.space.8}", "type": "dimension" }
+    }
+  }
+}

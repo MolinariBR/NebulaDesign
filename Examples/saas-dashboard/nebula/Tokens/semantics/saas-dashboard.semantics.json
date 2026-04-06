@@ -1,0 +1,240 @@
+{
+  "meta": {
+    "name": "Nebula SaaS Dashboard Example",
+    "version": "0.1.0",
+    "framework": "Nebula Design",
+    "framework_version": "4.3",
+    "description": "Instanciacao do framework para validar o metodo em um dashboard SaaS real.",
+    "generated_from": {
+      "base_font_px": 16,
+      "type_ratio": 1.25,
+      "space_anchor": {
+        "fibonacci-step": 9,
+        "fibonacci_value": 34,
+        "base_space_px": 14,
+        "formula": "F(n) x 14/34"
+      },
+      "base_duration_ms": 140,
+      "brand_hue_deg": 222,
+      "radius_unit_px": 2,
+      "shadow_y_unit_px": 2,
+      "color_space": "oklch"
+    }
+  },
+  "semantics": {
+    "space": {
+      "inset_xs": {
+        "value": "{primitives.space.3.value}",
+        "type": "dimension"
+      },
+      "inset_sm": {
+        "value": "{primitives.space.5.value}",
+        "type": "dimension"
+      },
+      "inset_md": {
+        "value": "{primitives.space.9.value}",
+        "type": "dimension"
+      },
+      "inset_lg": {
+        "value": "{primitives.space.14.value}",
+        "type": "dimension"
+      },
+      "inset_xl": {
+        "value": "{primitives.space.23.value}",
+        "type": "dimension"
+      },
+      "gap_xs": {
+        "value": "{primitives.space.3.value}",
+        "type": "dimension"
+      },
+      "gap_sm": {
+        "value": "{primitives.space.5.value}",
+        "type": "dimension"
+      },
+      "gap_md": {
+        "value": "{primitives.space.9.value}",
+        "type": "dimension"
+      },
+      "gap_lg": {
+        "value": "{primitives.space.14.value}",
+        "type": "dimension"
+      },
+      "gap_xl": {
+        "value": "{primitives.space.23.value}",
+        "type": "dimension"
+      },
+      "section_sm": {
+        "value": "{primitives.space.37.value}",
+        "type": "dimension"
+      },
+      "section_md": {
+        "value": "{primitives.space.59.value}",
+        "type": "dimension"
+      },
+      "section_lg": {
+        "value": "{primitives.space.96.value}",
+        "type": "dimension"
+      }
+    },
+    "text": {
+      "caption": {
+        "value": "{primitives.text.caption.value}",
+        "type": "fontSize"
+      },
+      "sm": {
+        "value": "{primitives.text.sm.value}",
+        "type": "fontSize"
+      },
+      "body": {
+        "value": "{primitives.text.body.value}",
+        "type": "fontSize"
+      },
+      "lead": {
+        "value": "{primitives.text.lead.value}",
+        "type": "fontSize"
+      },
+      "h3": {
+        "value": "{primitives.text.h3.value}",
+        "type": "fontSize"
+      },
+      "h2": {
+        "value": "{primitives.text.h2.value}",
+        "type": "fontSize"
+      },
+      "h1": {
+        "value": "{primitives.text.h1.value}",
+        "type": "fontSize"
+      },
+      "display": {
+        "value": "{primitives.text.display.value}",
+        "type": "fontSize"
+      },
+      "primary": {
+        "value": "{primitives.color.text_primary.value}",
+        "type": "color"
+      },
+      "secondary": {
+        "value": "{primitives.color.text_secondary.value}",
+        "type": "color"
+      },
+      "inverse": {
+        "value": "{primitives.color.text_inverse.value}",
+        "type": "color"
+      }
+    },
+    "leading": {
+      "display": {
+        "value": "{primitives.leading.display.value}",
+        "type": "number"
+      },
+      "heading": {
+        "value": "{primitives.leading.heading.value}",
+        "type": "number"
+      },
+      "body": {
+        "value": "{primitives.leading.body.value}",
+        "type": "number"
+      },
+      "compact": {
+        "value": "{primitives.leading.compact.value}",
+        "type": "number"
+      }
+    },
+    "surface": {
+      "page": {
+        "value": "{primitives.color.surface_page.value}",
+        "type": "color"
+      },
+      "panel": {
+        "value": "{primitives.color.surface_panel.value}",
+        "type": "color"
+      },
+      "card": {
+        "value": "{primitives.color.surface_card.value}",
+        "type": "color"
+      },
+      "alt": {
+        "value": "{primitives.color.surface_alt.value}",
+        "type": "color"
+      }
+    },
+    "interactive": {
+      "primary": {
+        "value": "{primitives.color.interactive_primary.value}",
+        "type": "color"
+      },
+      "primary_hover": {
+        "value": "{primitives.color.interactive_primary_hover.value}",
+        "type": "color"
+      },
+      "primary_active": {
+        "value": "{primitives.color.interactive_primary_active.value}",
+        "type": "color"
+      },
+      "focus_ring": {
+        "value": "{primitives.color.focus_ring.value}",
+        "type": "color"
+      },
+      "accent": {
+        "value": "{primitives.color.accent_cyan.value}",
+        "type": "color"
+      }
+    },
+    "motion": {
+      "instant": {
+        "value": "{primitives.duration.instant.value}",
+        "type": "duration"
+      },
+      "fast": {
+        "value": "{primitives.duration.fast.value}",
+        "type": "duration"
+      },
+      "normal": {
+        "value": "{primitives.duration.normal.value}",
+        "type": "duration"
+      },
+      "slow": {
+        "value": "{primitives.duration.slow.value}",
+        "type": "duration"
+      },
+      "ease_standard": {
+        "value": "{primitives.easing.harmonic.value}",
+        "type": "cubicBezier"
+      },
+      "ease_enter": {
+        "value": "{primitives.easing.out_phi.value}",
+        "type": "cubicBezier"
+      },
+      "ease_exit": {
+        "value": "{primitives.easing.in_phi.value}",
+        "type": "cubicBezier"
+      }
+    },
+    "shape": {
+      "radius_sm": {
+        "value": "{primitives.radius.sm.value}",
+        "type": "dimension"
+      },
+      "radius_md": {
+        "value": "{primitives.radius.md.value}",
+        "type": "dimension"
+      },
+      "radius_lg": {
+        "value": "{primitives.radius.lg.value}",
+        "type": "dimension"
+      },
+      "radius_xl": {
+        "value": "{primitives.radius.xl.value}",
+        "type": "dimension"
+      },
+      "stroke_default": {
+        "value": "{primitives.stroke.base.value}",
+        "type": "dimension"
+      },
+      "stroke_focus": {
+        "value": "{primitives.stroke.medium.value}",
+        "type": "dimension"
+      }
+    }
+  }
+}

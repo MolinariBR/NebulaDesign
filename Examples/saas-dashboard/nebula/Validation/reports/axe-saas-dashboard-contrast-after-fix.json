@@ -1,0 +1,1455 @@
+[
+  {
+    "testEngine": {
+      "name": "axe-core",
+      "version": "4.11.2"
+    },
+    "testRunner": {
+      "name": "axe"
+    },
+    "testEnvironment": {
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/147.0.0.0 Safari/537.36",
+      "windowWidth": 780,
+      "windowHeight": 437,
+      "orientationAngle": 0,
+      "orientationType": "landscape-primary"
+    },
+    "timestamp": "2026-04-06T16:19:10.603Z",
+    "url": "file:///home/mau/molinari/NebulaDesign/Examples/saas-dashboard/index.html",
+    "toolOptions": {
+      "runOnly": {
+        "type": "rule",
+        "values": [
+          "color-contrast"
+        ]
+      },
+      "reporter": "v1"
+    },
+    "inapplicable": [],
+    "passes": [
+      {
+        "id": "color-contrast",
+        "impact": null,
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT",
+          "RGAAv4",
+          "RGAA-3.2.1"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.11/color-contrast?application=webdriverjs",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#fafcfe",
+                  "contrastRatio": 7.24,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "bold",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 7.24"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<p class=\"brand-kicker\">Nebula Ops</p>",
+            "target": [
+              ".brand-kicker"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#fafcfe",
+                  "contrastRatio": 16.84,
+                  "fontSize": "18.8pt (25px)",
+                  "fontWeight": "bold",
+                  "expectedContrastRatio": "3:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.84"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<h2>Control Hub</h2>",
+            "target": [
+              ".brand-block > h2"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#fafcfe",
+                  "contrastRatio": 7.24,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 7.24"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<p>Visao unica de receita, ativacao e risco operacional.</p>",
+            "target": [
+              "p:nth-child(3)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#dce6ed",
+                  "contrastRatio": 13.68,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 13.68"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<a class=\"is-active\" href=\"#\">Resumo</a>",
+            "target": [
+              ".is-active"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#fafcfe",
+                  "contrastRatio": 7.24,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 7.24"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<a href=\"#\">Receita</a>",
+            "target": [
+              "a:nth-child(2)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#fafcfe",
+                  "contrastRatio": 7.24,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 7.24"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<a href=\"#\">Clientes</a>",
+            "target": [
+              "a:nth-child(3)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#fafcfe",
+                  "contrastRatio": 7.24,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 7.24"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<a href=\"#\">Suporte</a>",
+            "target": [
+              "a:nth-child(4)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#fafcfe",
+                  "contrastRatio": 7.24,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 7.24"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<a href=\"#\">Configuracoes</a>",
+            "target": [
+              "a:nth-child(5)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#f3f8fc",
+                  "contrastRatio": 6.96,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 6.96"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<p>Meta trimestral</p>",
+            "target": [
+              ".sidebar-note > p"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f3f8fc",
+                  "contrastRatio": 16.2,
+                  "fontSize": "18.8pt (25px)",
+                  "fontWeight": "bold",
+                  "expectedContrastRatio": "3:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.2"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<strong>R$ 2.4M</strong>",
+            "target": [
+              ".sidebar-note > strong"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#f3f8fc",
+                  "contrastRatio": 6.96,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 6.96"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<span>84% concluido</span>",
+            "target": [
+              ".sidebar-note > span"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#00658b",
+                  "bgColor": "#eef2f7",
+                  "contrastRatio": 5.77,
+                  "fontSize": "9.0pt (12px)",
+                  "fontWeight": "bold",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 5.77"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<p class=\"eyebrow\">SaaS Dashboard Example</p>",
+            "target": [
+              ".eyebrow"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#eef2f7",
+                  "contrastRatio": 15.41,
+                  "fontSize": "18.0pt (24px)",
+                  "fontWeight": "bold",
+                  "expectedContrastRatio": "3:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 15.41"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<h1>Painel operacional em tempo quase real</h1>",
+            "target": [
+              "h1"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#fafcfe",
+                  "contrastRatio": 16.84,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.84"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<input id=\"search\" name=\"search\" type=\"search\" placeholder=\"Buscar cliente ou ticket\">",
+            "target": [
+              "#search"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#eef2f7",
+                  "contrastRatio": 15.41,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 15.41"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<button class=\"btn-ghost\" type=\"button\">Exportar CSV</button>",
+            "target": [
+              ".btn-ghost"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#f6f9fb",
+                  "bgColor": "#00658b",
+                  "contrastRatio": 6.14,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 6.14"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<button class=\"btn-primary\" type=\"button\">Novo relatorio</button>",
+            "target": [
+              ".btn-primary"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 7.11,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 7.11"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<p>MRR atual</p>",
+            "target": [
+              ".stat-card:nth-child(1) > p"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "18.8pt (25px)",
+                  "fontWeight": "bold",
+                  "expectedContrastRatio": "3:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<strong>R$ 812k</strong>",
+            "target": [
+              ".stat-card:nth-child(1) > strong"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#0a6d37",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 6.16,
+                  "fontSize": "9.0pt (12px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 6.16"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<span class=\"positive\">+6.8% vs mes anterior</span>",
+            "target": [
+              ".stat-card:nth-child(1) > .positive"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 7.11,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 7.11"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<p>Churn mensal</p>",
+            "target": [
+              ".delay-1.stat-card > p"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "18.8pt (25px)",
+                  "fontWeight": "bold",
+                  "expectedContrastRatio": "3:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<strong>1.9%</strong>",
+            "target": [
+              ".delay-1.stat-card > strong"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#0a6d37",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 6.16,
+                  "fontSize": "9.0pt (12px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 6.16"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<span class=\"positive\">-0.4pp</span>",
+            "target": [
+              ".delay-1.stat-card > .positive"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 7.11,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 7.11"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<p>Tickets criticos</p>",
+            "target": [
+              ".delay-2.stat-card > p"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "18.8pt (25px)",
+                  "fontWeight": "bold",
+                  "expectedContrastRatio": "3:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<strong>14</strong>",
+            "target": [
+              ".delay-2.stat-card > strong"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#805d00",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 5.75,
+                  "fontSize": "9.0pt (12px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 5.75"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<span class=\"warning\">3 aguardando engenharia</span>",
+            "target": [
+              ".warning"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 7.11,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 7.11"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<p>Ativacao em 7 dias</p>",
+            "target": [
+              ".delay-3 > p"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "18.8pt (25px)",
+                  "fontWeight": "bold",
+                  "expectedContrastRatio": "3:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<strong>73%</strong>",
+            "target": [
+              ".delay-3 > strong"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#0a6d37",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 6.16,
+                  "fontSize": "9.0pt (12px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 6.16"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<span class=\"positive\">+5pp apos onboarding novo</span>",
+            "target": [
+              ".delay-3 > .positive"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "15.0pt (20px)",
+                  "fontWeight": "bold",
+                  "expectedContrastRatio": "3:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<h2>Receita semanal</h2>",
+            "target": [
+              ".chart-card > .card-head > h2"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 7.11,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 7.11"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<p>Ultimas 8 semanas</p>",
+            "target": [
+              ".chart-card > .card-head > p"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "15.0pt (20px)",
+                  "fontWeight": "bold",
+                  "expectedContrastRatio": "3:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<h2>Fila de acoes</h2>",
+            "target": [
+              ".activity-card > .card-head > h2"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 7.11,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 7.11"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<p>Prioridade das proximas 24h</p>",
+            "target": [
+              ".activity-card > .card-head > p"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<li>\n                <span class=\"badge urgent\">Urgente</span>\n                3 renovacoes enterprise para revisao juridica\n              </li>",
+            "target": [
+              "li:nth-child(1)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#a21b18",
+                  "bgColor": "#f1dedd",
+                  "contrastRatio": 5.99,
+                  "fontSize": "9.0pt (12px)",
+                  "fontWeight": "bold",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 5.99"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<span class=\"badge urgent\">Urgente</span>",
+            "target": [
+              ".urgent"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<li>\n                <span class=\"badge normal\">Normal</span>\n                Ajustar regra de roteamento no onboarding self-serve\n              </li>",
+            "target": [
+              "li:nth-child(2)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#00658b",
+                  "bgColor": "#daeaf1",
+                  "contrastRatio": 5.26,
+                  "fontSize": "9.0pt (12px)",
+                  "fontWeight": "bold",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 5.26"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<span class=\"badge normal\">Normal</span>",
+            "target": [
+              "li:nth-child(2) > .normal.badge"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<li>\n                <span class=\"badge normal\">Normal</span>\n                Revisar playbook de churn para contas SMB\n              </li>",
+            "target": [
+              "li:nth-child(3)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#00658b",
+                  "bgColor": "#daeaf1",
+                  "contrastRatio": 5.26,
+                  "fontSize": "9.0pt (12px)",
+                  "fontWeight": "bold",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 5.26"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<span class=\"badge normal\">Normal</span>",
+            "target": [
+              "li:nth-child(3) > .normal.badge"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "15.0pt (20px)",
+                  "fontWeight": "bold",
+                  "expectedContrastRatio": "3:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<h2>Contas em risco</h2>",
+            "target": [
+              ".table-card > .card-head > h2"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 7.11,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 7.11"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<p>Clientes com queda de uso nas ultimas 2 semanas</p>",
+            "target": [
+              ".table-card > .card-head > p"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 7.11,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 7.11"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<th>Conta</th>",
+            "target": [
+              "th:nth-child(1)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 7.11,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 7.11"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<th>Plano</th>",
+            "target": [
+              "th:nth-child(2)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 7.11,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 7.11"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<th>Uso</th>",
+            "target": [
+              "th:nth-child(3)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#4e565f",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 7.11,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 7.11"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<th>Saude</th>",
+            "target": [
+              "th:nth-child(4)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<td>Atlas Tech</td>",
+            "target": [
+              "tr:nth-child(1) > td:nth-child(1)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<td>Growth</td>",
+            "target": [
+              "tr:nth-child(1) > td:nth-child(2)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<td>-23%</td>",
+            "target": [
+              "tr:nth-child(1) > td:nth-child(3)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#805d00",
+                  "bgColor": "#e6e1d7",
+                  "contrastRatio": 4.62,
+                  "fontSize": "9.0pt (12px)",
+                  "fontWeight": "bold",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 4.62"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<span class=\"pill risk\">Risco medio</span>",
+            "target": [
+              "tr:nth-child(1) > td:nth-child(4) > .risk.pill"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<td>Solace Data</td>",
+            "target": [
+              "tr:nth-child(2) > td:nth-child(1)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<td>Scale</td>",
+            "target": [
+              "tr:nth-child(2) > td:nth-child(2)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<td>-31%</td>",
+            "target": [
+              "tr:nth-child(2) > td:nth-child(3)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#a21b18",
+                  "bgColor": "#f0dad8",
+                  "contrastRatio": 5.81,
+                  "fontSize": "9.0pt (12px)",
+                  "fontWeight": "bold",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 5.81"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<span class=\"pill critical\">Risco alto</span>",
+            "target": [
+              ".critical"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<td>Nova Fiber</td>",
+            "target": [
+              "tr:nth-child(3) > td:nth-child(1)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<td>Starter</td>",
+            "target": [
+              "tr:nth-child(3) > td:nth-child(2)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#141b24",
+                  "bgColor": "#f7fafe",
+                  "contrastRatio": 16.55,
+                  "fontSize": "9.8pt (13px)",
+                  "fontWeight": "normal",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 16.55"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<td>-18%</td>",
+            "target": [
+              "tr:nth-child(3) > td:nth-child(3)"
+            ]
+          },
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "fgColor": "#805d00",
+                  "bgColor": "#e6e1d7",
+                  "contrastRatio": 4.62,
+                  "fontSize": "9.0pt (12px)",
+                  "fontWeight": "bold",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element has sufficient color contrast of 4.62"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": null,
+            "html": "<span class=\"pill risk\">Risco medio</span>",
+            "target": [
+              "tr:nth-child(3) > td:nth-child(4) > .risk.pill"
+            ]
+          }
+        ]
+      }
+    ],
+    "incomplete": [],
+    "violations": []
+  }
+]

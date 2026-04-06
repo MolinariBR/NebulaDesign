@@ -1,0 +1,9 @@
+:root {
+  /* Semantics mapped from primitives */
+  --surface-page: var(--color-neutral-0);
+  --surface-panel: var(--color-neutral-0);
+  --text-primary: var(--color-neutral-900);
+
+  --space-inset-md: var(--space-16);
+  --space-gap-sm: var(--space-8);
+}

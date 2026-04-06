@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nébula Landing Page Example</title>
+    <meta
+      name="description"
+      content="Exemplo de landing page para validar o framework Nébula Design em interface real."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="#">Nébula Studio</a>
+        <nav class="nav-links" aria-label="Navegação principal">
+          <a href="#produto">Produto</a>
+          <a href="#valor">Valor</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <button class="btn-primary btn-compact">Falar com time</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="produto">
+        <div class="container hero-grid">
+          <div class="hero-copy fade-up">
+            <p class="hero-eyebrow">Framework validado em interface real</p>
+            <h1>
+              Landing page orientada por tokens semânticos,
+              sem arbitrariedade visual.
+            </h1>
+            <p class="hero-lead">
+              Este exemplo aplica o fluxo completo do Nébula Design: âncoras,
+              derivação, quantização, semântica e componentes.
+            </p>
+            <div class="hero-actions">
+              <button class="btn-primary">Ver demonstração</button>
+              <button class="btn-ghost">Ler documentação</button>
+            </div>
+            <ul class="hero-meta" aria-label="Indicadores">
+              <li>
+                <strong>+38%</strong>
+                Clareza visual percebida
+              </li>
+              <li>
+                <strong>-27%</strong>
+                Overrides por componente
+              </li>
+              <li>
+                <strong>100%</strong>
+                Rastreabilidade de tokens
+              </li>
+            </ul>
+          </div>
+
+          <aside class="hero-panel fade-up delay-1" aria-label="Preview da interface">
+            <div class="preview-header">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <div class="preview-body">
+              <p class="preview-title">Painel de Campanha</p>
+              <div class="preview-stat">
+                <span>Conversão semanal</span>
+                <strong>12.8%</strong>
+              </div>
+              <div class="preview-bar" role="presentation">
+                <div></div>
+              </div>
+              <div class="preview-grid">
+                <article>
+                  <p>Leads</p>
+                  <strong>4.320</strong>
+                </article>
+                <article>
+                  <p>CAC</p>
+                  <strong>R$ 43</strong>
+                </article>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="features" id="valor">
+        <div class="container">
+          <div class="section-head fade-up">
+            <p>Aplicação prática do framework</p>
+            <h2>Três blocos para validar coerência em UI real</h2>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card fade-up delay-1">
+              <h3>Derivação auditável</h3>
+              <p>
+                Cada token nasce de âncoras explícitas, com quantização documentada
+                e nomenclatura semântica.
+              </p>
+              <a href="#">Ver cadeia de decisão</a>
+            </article>
+
+            <article class="feature-card fade-up delay-2">
+              <h3>Semântica aplicada</h3>
+              <p>
+                Componentes desta página consomem apenas tokens semânticos e de
+                componente, nunca primitivos diretos.
+              </p>
+              <a href="#">Inspecionar tokens</a>
+            </article>
+
+            <article class="feature-card fade-up delay-3">
+              <h3>Validação operacional</h3>
+              <p>
+                O exemplo foi acompanhado por checklist de validação e registro de
+                exceções para evitar desvios silenciosos.
+              </p>
+              <a href="#">Abrir checklist</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" id="contato">
+        <div class="container cta-shell fade-up">
+          <div>
+            <p class="cta-kicker">Próximo passo</p>
+            <h2>Quer aplicar o mesmo fluxo no seu produto?</h2>
+            <p>
+              Receba o pacote inicial com anchors, tokens e validação pronta para
+              o seu contexto.
+            </p>
+          </div>
+
+          <form class="cta-form" action="#" method="post">
+            <label class="sr-only" for="email">Seu e-mail</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="seu-email@empresa.com"
+              required
+            />
+            <button class="btn-primary" type="submit">Solicitar pacote</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-shell">
+        <p>Nébula Design Example · Landing Page</p>
+        <p>Workflow aplicado: âncoras → derivação → quantização → semântica → componentes.</p>
+      </div>
+    </footer>
+  </body>
+</html>

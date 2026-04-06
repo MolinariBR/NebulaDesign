@@ -1,0 +1,258 @@
+{
+  "meta": {
+    "name": "Nébula Landing Page Example",
+    "version": "0.1.0",
+    "framework": "Nébula Design",
+    "framework_version": "4.3",
+    "description": "Instanciação do framework para validar o método em uma landing page real.",
+    "generated_from": {
+      "base_font_px": 18,
+      "type_ratio": 1.333,
+      "space_anchor": {
+        "fibonacci-step": 9,
+        "fibonacci_value": 34,
+        "base_space_px": 16,
+        "formula": "F(n) × 16/34"
+      },
+      "base_duration_ms": 180,
+      "brand_hue_deg": 208,
+      "radius_unit_px": 3,
+      "shadow_y_unit_px": 3,
+      "color_space": "oklch"
+    }
+  },
+  "primitives": {
+    "space": {
+      "2": {
+        "value": "2px",
+        "type": "dimension"
+      },
+      "4": {
+        "value": "4px",
+        "type": "dimension"
+      },
+      "6": {
+        "value": "6px",
+        "type": "dimension"
+      },
+      "10": {
+        "value": "10px",
+        "type": "dimension"
+      },
+      "16": {
+        "value": "16px",
+        "type": "dimension"
+      },
+      "26": {
+        "value": "26px",
+        "type": "dimension"
+      },
+      "42": {
+        "value": "42px",
+        "type": "dimension"
+      },
+      "68": {
+        "value": "68px",
+        "type": "dimension"
+      },
+      "110": {
+        "value": "110px",
+        "type": "dimension"
+      }
+    },
+    "text": {
+      "caption": {
+        "value": "10px",
+        "type": "fontSize"
+      },
+      "sm": {
+        "value": "14px",
+        "type": "fontSize"
+      },
+      "body": {
+        "value": "18px",
+        "type": "fontSize"
+      },
+      "lead": {
+        "value": "20px",
+        "type": "fontSize"
+      },
+      "h3": {
+        "value": "24px",
+        "type": "fontSize"
+      },
+      "h2": {
+        "value": "32px",
+        "type": "fontSize"
+      },
+      "h1": {
+        "value": "43px",
+        "type": "fontSize"
+      },
+      "display": {
+        "value": "57px",
+        "type": "fontSize"
+      }
+    },
+    "leading": {
+      "display": {
+        "value": 1.05,
+        "type": "number"
+      },
+      "heading": {
+        "value": 1.15,
+        "type": "number"
+      },
+      "body": {
+        "value": 1.55,
+        "type": "number"
+      },
+      "compact": {
+        "value": 1.35,
+        "type": "number"
+      }
+    },
+    "duration": {
+      "instant": {
+        "value": "69ms",
+        "type": "duration"
+      },
+      "fast": {
+        "value": "111ms",
+        "type": "duration"
+      },
+      "normal": {
+        "value": "180ms",
+        "type": "duration"
+      },
+      "slow": {
+        "value": "291ms",
+        "type": "duration"
+      },
+      "slower": {
+        "value": "471ms",
+        "type": "duration"
+      },
+      "slowest": {
+        "value": "762ms",
+        "type": "duration"
+      }
+    },
+    "easing": {
+      "harmonic": {
+        "value": "cubic-bezier(0.618, 0.000, 0.382, 1.000)",
+        "type": "cubicBezier"
+      },
+      "out_phi": {
+        "value": "cubic-bezier(0.000, 0.000, 0.382, 1.000)",
+        "type": "cubicBezier"
+      },
+      "in_phi": {
+        "value": "cubic-bezier(0.618, 0.000, 1.000, 1.000)",
+        "type": "cubicBezier"
+      }
+    },
+    "radius": {
+      "xs": {
+        "value": "3px",
+        "type": "dimension"
+      },
+      "sm": {
+        "value": "6px",
+        "type": "dimension"
+      },
+      "md": {
+        "value": "9px",
+        "type": "dimension"
+      },
+      "lg": {
+        "value": "15px",
+        "type": "dimension"
+      },
+      "xl": {
+        "value": "24px",
+        "type": "dimension"
+      },
+      "pill": {
+        "value": "9999px",
+        "type": "dimension"
+      }
+    },
+    "stroke": {
+      "thin": {
+        "value": "1px",
+        "type": "dimension"
+      },
+      "base": {
+        "value": "1.5px",
+        "type": "dimension"
+      },
+      "medium": {
+        "value": "2px",
+        "type": "dimension"
+      },
+      "thick": {
+        "value": "3px",
+        "type": "dimension"
+      }
+    },
+    "color": {
+      "surface_page": {
+        "value": "oklch(0.97 0.015 95)",
+        "type": "color"
+      },
+      "surface_card": {
+        "value": "oklch(0.995 0.007 95)",
+        "type": "color"
+      },
+      "surface_highlight": {
+        "value": "oklch(0.93 0.035 208)",
+        "type": "color"
+      },
+      "text_primary": {
+        "value": "oklch(0.21 0.02 250)",
+        "type": "color"
+      },
+      "text_secondary": {
+        "value": "oklch(0.42 0.018 245)",
+        "type": "color"
+      },
+      "text_inverse": {
+        "value": "oklch(0.98 0.01 95)",
+        "type": "color"
+      },
+      "interactive_primary": {
+        "value": "oklch(0.49 0.14 208)",
+        "type": "color"
+      },
+      "interactive_primary_hover": {
+        "value": "oklch(0.45 0.16 208)",
+        "type": "color"
+      },
+      "interactive_primary_active": {
+        "value": "oklch(0.40 0.18 208)",
+        "type": "color"
+      },
+      "focus_ring": {
+        "value": "oklch(0.73 0.13 208)",
+        "type": "color"
+      },
+      "accent_warm": {
+        "value": "oklch(0.74 0.13 55)",
+        "type": "color"
+      },
+      "status_success": {
+        "value": "oklch(0.72 0.15 150)",
+        "type": "color"
+      },
+      "status_warning": {
+        "value": "oklch(0.82 0.15 85)",
+        "type": "color"
+      },
+      "status_error": {
+        "value": "oklch(0.63 0.22 28)",
+        "type": "color"
+      }
+    }
+  }
+}

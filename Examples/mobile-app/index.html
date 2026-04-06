@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nebula Mobile App Example</title>
+    <meta
+      name="description"
+      content="Exemplo mobile app para validar o framework Nebula Design em interface real."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <section class="phone-shell" aria-label="Preview do app mobile">
+        <header class="app-header fade-up">
+          <div>
+            <p class="eyebrow">Nebula Mobile</p>
+            <h1>Bom dia, Mauro</h1>
+          </div>
+          <button class="avatar-btn" type="button" aria-label="Abrir perfil">
+            M
+          </button>
+        </header>
+
+        <form class="search-wrap fade-up delay-1" action="#" method="get">
+          <label class="sr-only" for="search">Buscar tarefa</label>
+          <input
+            id="search"
+            name="search"
+            type="search"
+            placeholder="Buscar tarefas, habitos ou lembretes"
+          />
+        </form>
+
+        <section class="quick-actions fade-up delay-1" aria-label="Acoes rapidas">
+          <button class="chip chip-default" type="button">Hoje</button>
+          <button class="chip chip-default" type="button">Habitos</button>
+          <button class="chip chip-default" type="button">Financeiro</button>
+          <button class="chip chip-default" type="button">Saude</button>
+        </section>
+
+        <section class="cards-grid fade-up delay-2" aria-label="Lista de tarefas">
+          <article class="task-card">
+            <div class="task-head">
+              <h2>Treino de corrida</h2>
+              <span class="chip chip-success">Concluido</span>
+            </div>
+            <p>5.2 km finalizados com pace medio de 5:24.</p>
+            <footer>
+              <span>Hoje, 06:30</span>
+              <button class="btn-ghost" type="button">Detalhes</button>
+            </footer>
+          </article>
+
+          <article class="task-card">
+            <div class="task-head">
+              <h2>Revisar sprint pessoal</h2>
+              <span class="chip chip-warning">Em progresso</span>
+            </div>
+            <p>Atualizar backlog semanal e ajustar prioridades.</p>
+            <footer>
+              <span>Hoje, 11:00</span>
+              <button class="btn-ghost" type="button">Abrir</button>
+            </footer>
+          </article>
+
+          <article class="task-card">
+            <div class="task-head">
+              <h2>Pagar assinatura cloud</h2>
+              <span class="chip chip-error">Urgente</span>
+            </div>
+            <p>Vencimento em 1 dia para evitar bloqueio de servico.</p>
+            <footer>
+              <span>Amanha, 08:00</span>
+              <button class="btn-ghost" type="button">Resolver</button>
+            </footer>
+          </article>
+        </section>
+
+        <nav class="tabbar fade-up delay-3" aria-label="Navegacao principal">
+          <button class="tab is-active" type="button">Inicio</button>
+          <button class="tab" type="button">Agenda</button>
+          <button class="tab" type="button">Metas</button>
+          <button class="tab" type="button">Perfil</button>
+        </nav>
+
+        <button class="fab fade-up delay-3" type="button" aria-label="Adicionar item">
+          +
+        </button>
+      </section>
+    </main>
+  </body>
+</html>

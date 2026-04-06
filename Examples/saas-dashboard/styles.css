@@ -1,0 +1,462 @@
+@import "./nebula/css/saas-dashboard.tokens.css";
+
+:root {
+  color-scheme: light;
+  --sidebar-width: 268px;
+  --outline-offset: var(--space-2);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  font-size: var(--text-role-body);
+  line-height: var(--leading-role-body);
+  color: var(--text-role-primary);
+  background: var(--surface-page);
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-family: "Sora", "IBM Plex Sans", sans-serif;
+}
+
+p {
+  margin: 0;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(220px, var(--sidebar-width)) 1fr;
+}
+
+.sidebar {
+  padding: var(--space-inset-xl);
+  border-right: var(--shape-stroke-default) solid color-mix(in oklab, var(--text-role-secondary) 26%, transparent);
+  background: var(--surface-panel);
+  display: grid;
+  align-content: start;
+  gap: var(--space-gap-xl);
+}
+
+.brand-kicker,
+.eyebrow {
+  font-size: var(--text-role-caption);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  color: var(--interactive-primary);
+}
+
+.brand-block h2 {
+  margin-top: var(--space-gap-sm);
+  font-size: var(--text-role-h2);
+  line-height: var(--leading-role-heading);
+}
+
+.brand-block p {
+  margin-top: var(--space-gap-sm);
+  color: var(--text-role-secondary);
+  font-size: var(--text-role-sm);
+}
+
+.nav-menu {
+  display: grid;
+  gap: var(--space-gap-xs);
+}
+
+.nav-menu a {
+  text-decoration: none;
+  font-size: var(--nav-item-text-size);
+  color: var(--nav-item-text-default);
+  padding-inline: var(--nav-item-padding-inline);
+  padding-block: var(--nav-item-padding-block);
+  border-radius: var(--nav-item-radius);
+  transition: background-color var(--motion-fast) var(--motion-ease-standard), color var(--motion-fast) var(--motion-ease-standard);
+}
+
+.nav-menu a:hover,
+.nav-menu a.is-active {
+  background: var(--nav-item-bg-active);
+  color: var(--nav-item-text-active);
+}
+
+.sidebar-note {
+  border: var(--shape-stroke-default) solid color-mix(in oklab, var(--interactive-primary) 32%, transparent);
+  border-radius: var(--shape-radius-lg);
+  padding: var(--space-inset-lg);
+  background: color-mix(in oklab, var(--surface-card) 86%, var(--surface-alt));
+  display: grid;
+  gap: var(--space-gap-xs);
+}
+
+.sidebar-note p,
+.sidebar-note span {
+  color: var(--text-role-secondary);
+  font-size: var(--text-role-sm);
+}
+
+.sidebar-note strong {
+  font-size: var(--text-role-h2);
+  line-height: var(--leading-role-heading);
+}
+
+.main-area {
+  padding: var(--space-inset-xl);
+  display: grid;
+  gap: var(--space-gap-lg);
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-gap-lg);
+  align-items: end;
+  flex-wrap: wrap;
+}
+
+.topbar h1 {
+  margin-top: var(--space-gap-xs);
+  font-size: clamp(1.5rem, 3vw, var(--text-role-h1));
+  line-height: var(--leading-role-heading);
+}
+
+.topbar-actions {
+  display: flex;
+  gap: var(--space-gap-sm);
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.search-form input {
+  min-width: 260px;
+  border-radius: var(--input-search-radius);
+  border: var(--input-search-border-width) solid color-mix(in oklab, var(--text-role-secondary) 30%, transparent);
+  background: var(--input-search-bg);
+  padding-inline: var(--input-search-padding-inline);
+  padding-block: var(--input-search-padding-block);
+  color: var(--input-search-text-color);
+  font-size: var(--input-search-text-size);
+}
+
+.search-form input::placeholder {
+  color: var(--input-search-placeholder-color);
+}
+
+.search-form input:focus-visible {
+  outline: var(--shape-stroke-focus) solid var(--input-search-focus-ring-color);
+  outline-offset: var(--outline-offset);
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-gap-md);
+}
+
+.stat-card {
+  padding: var(--card-stat-padding);
+  border-radius: var(--card-stat-radius);
+  background: var(--card-stat-bg);
+  border: var(--card-stat-border-width) solid color-mix(in oklab, var(--text-role-secondary) 22%, transparent);
+  display: grid;
+  gap: var(--card-stat-gap);
+}
+
+.stat-card p {
+  color: var(--text-role-secondary);
+  font-size: var(--card-stat-title-size);
+}
+
+.stat-card strong {
+  font-size: var(--card-stat-value-size);
+  line-height: var(--leading-role-heading);
+}
+
+.stat-card span {
+  font-size: var(--text-role-caption);
+  font-weight: 600;
+}
+
+.positive {
+  color: var(--color-status-success);
+}
+
+.warning {
+  color: var(--color-status-warning);
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: var(--space-gap-md);
+}
+
+.chart-card,
+.activity-card,
+.table-card {
+  border: var(--shape-stroke-default) solid color-mix(in oklab, var(--text-role-secondary) 22%, transparent);
+  border-radius: var(--shape-radius-lg);
+  background: var(--surface-card);
+  padding: var(--space-inset-lg);
+}
+
+.card-head h2 {
+  font-size: var(--text-role-h3);
+  line-height: var(--leading-role-heading);
+}
+
+.card-head p {
+  margin-top: var(--space-gap-xs);
+  color: var(--text-role-secondary);
+  font-size: var(--text-role-sm);
+}
+
+.bar-chart {
+  margin-top: var(--space-gap-lg);
+  height: 220px;
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: var(--space-gap-sm);
+  align-items: end;
+}
+
+.bar-chart span {
+  display: block;
+  height: var(--bar-h);
+  border-radius: var(--shape-radius-sm) var(--shape-radius-sm) 0 0;
+  background: linear-gradient(180deg, var(--interactive-accent), var(--interactive-primary));
+}
+
+.activity-card ul {
+  list-style: none;
+  margin: var(--space-gap-lg) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-gap-sm);
+}
+
+.activity-card li {
+  border: var(--shape-stroke-default) solid color-mix(in oklab, var(--text-role-secondary) 20%, transparent);
+  border-radius: var(--shape-radius-md);
+  padding: var(--space-inset-md);
+  display: grid;
+  gap: var(--space-gap-xs);
+  font-size: var(--text-role-sm);
+}
+
+.badge {
+  width: fit-content;
+  border-radius: var(--radius-pill);
+  padding-inline: var(--space-inset-sm);
+  padding-block: var(--space-2);
+  font-size: var(--text-role-caption);
+  font-weight: 700;
+}
+
+.badge.urgent {
+  color: var(--color-status-error);
+  background: color-mix(in oklab, var(--color-status-error) 14%, var(--surface-panel));
+}
+
+.badge.normal {
+  color: var(--interactive-primary);
+  background: color-mix(in oklab, var(--interactive-primary) 12%, var(--surface-panel));
+}
+
+.table-card table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: var(--space-gap-lg);
+}
+
+.table-card th,
+.table-card td {
+  text-align: left;
+  font-size: var(--table-row-text-size);
+  padding-block: var(--table-row-padding-block);
+  border-bottom: var(--table-row-border-width) solid color-mix(in oklab, var(--text-role-secondary) 18%, transparent);
+}
+
+.table-card th {
+  color: var(--text-role-secondary);
+  font-weight: 600;
+}
+
+.table-card tbody tr {
+  transition: background-color var(--motion-fast) var(--motion-ease-standard);
+}
+
+.table-card tbody tr:hover {
+  background: var(--table-row-bg-hover);
+}
+
+.pill {
+  border-radius: var(--radius-pill);
+  padding-inline: var(--space-inset-sm);
+  padding-block: var(--space-2);
+  font-size: var(--text-role-caption);
+  font-weight: 700;
+}
+
+.pill.risk {
+  color: var(--color-status-warning);
+  background: color-mix(in oklab, var(--color-status-warning) 16%, var(--surface-panel));
+}
+
+.pill.critical {
+  color: var(--color-status-error);
+  background: color-mix(in oklab, var(--color-status-error) 16%, var(--surface-panel));
+}
+
+.btn-primary,
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--button-primary-radius);
+  padding-inline: var(--button-primary-padding-inline);
+  padding-block: var(--button-primary-padding-block);
+  border: none;
+  font-size: var(--button-primary-font-size);
+  line-height: var(--button-primary-line-height);
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--button-primary-transition-duration) var(--button-primary-transition-easing),
+    color var(--button-primary-transition-duration) var(--button-primary-transition-easing),
+    transform var(--button-primary-transition-duration) var(--button-primary-transition-easing);
+}
+
+.btn-primary {
+  background: var(--button-primary-bg);
+  color: var(--button-primary-text);
+}
+
+.btn-primary:hover {
+  background: var(--button-primary-bg-hover);
+  transform: translateY(calc(var(--space-2) / -2));
+}
+
+.btn-primary:active {
+  background: var(--button-primary-bg-active);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text-role-primary);
+  border: var(--shape-stroke-default) solid color-mix(in oklab, var(--interactive-primary) 36%, transparent);
+}
+
+.btn-primary:focus-visible,
+.btn-ghost:focus-visible {
+  outline: var(--button-primary-focus-ring-width) solid var(--button-primary-focus-ring-color);
+  outline-offset: var(--outline-offset);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(var(--space-9));
+  animation: fade-up var(--motion-normal) var(--motion-ease-enter) forwards;
+}
+
+.delay-1 {
+  animation-delay: var(--motion-instant);
+}
+
+.delay-2 {
+  animation-delay: calc(var(--motion-fast) + var(--motion-instant));
+}
+
+.delay-3 {
+  animation-delay: calc(var(--motion-normal) + var(--motion-instant));
+}
+
+@keyframes fade-up {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1200px) {
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    border-right: 0;
+    border-bottom: var(--shape-stroke-default) solid color-mix(in oklab, var(--text-role-secondary) 26%, transparent);
+  }
+
+  .topbar {
+    align-items: start;
+  }
+
+  .search-form input {
+    min-width: 220px;
+  }
+}
+
+@media (max-width: 680px) {
+  .main-area,
+  .sidebar {
+    padding: var(--space-inset-lg);
+  }
+
+  .metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .search-form {
+    width: 100%;
+  }
+
+  .search-form input {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .fade-up {
+    opacity: 1;
+    transform: none;
+  }
+}

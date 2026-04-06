@@ -1,0 +1,817 @@
+{
+  "$schema": "https://example.com/nebula-design/tokens.schema.json",
+  "meta": {
+    "name": "Nébula Design Example Tokens",
+    "version": "0.1.0",
+    "framework": "Nébula Design",
+    "framework_version": "4.3",
+    "description": "Exemplo de tokens derivados a partir de uma configuração específica de âncoras. Este arquivo não é uma biblioteca universal de tokens; é uma instanciação do método.",
+    "generated_from": {
+      "base_font_px": 16,
+      "type_ratio": 1.333,
+      "space_anchor": {
+        "fibonacci-step": 9,
+        "fibonacci_value": 34,
+        "base_space_px": 16,
+        "formula": "F(n) × 16/34"
+      },
+      "base_duration_ms": 150,
+      "brand_hue_deg": 220,
+      "radius_unit_px": 2,
+      "color_space": "oklch"
+    }
+  },
+  "primitives": {
+    "space": {
+      "2": {
+        "value": "2px",
+        "type": "dimension",
+        "description": "Micro-step de ajuste fino.",
+        "attributes": {
+          "category": "spacing",
+          "fibonacci-step": 5,
+          "ideal-value": "2.35px",
+          "quantization-error": "-15%",
+          "structural": false
+        }
+      },
+      "4": {
+        "value": "4px",
+        "type": "dimension",
+        "description": "Gap mínimo e inset xs.",
+        "attributes": {
+          "category": "spacing",
+          "fibonacci-step": 6,
+          "ideal-value": "3.76px",
+          "quantization-error": "+6%",
+          "structural": false
+        }
+      },
+      "6": {
+        "value": "6px",
+        "type": "dimension",
+        "description": "Inset pequeno e gap sm.",
+        "attributes": {
+          "category": "spacing",
+          "fibonacci-step": 7,
+          "ideal-value": "6.12px",
+          "quantization-error": "-2%",
+          "structural": true
+        }
+      },
+      "10": {
+        "value": "10px",
+        "type": "dimension",
+        "description": "Padding md e gap md.",
+        "attributes": {
+          "category": "spacing",
+          "fibonacci-step": 8,
+          "ideal-value": "9.88px",
+          "quantization-error": "+1.2%",
+          "structural": true
+        }
+      },
+      "16": {
+        "value": "16px",
+        "type": "dimension",
+        "description": "Âncora principal do espaçamento.",
+        "attributes": {
+          "category": "spacing",
+          "fibonacci-step": 9,
+          "ideal-value": "16.00px",
+          "quantization-error": "0%",
+          "anchor": true,
+          "structural": true
+        }
+      },
+      "26": {
+        "value": "26px",
+        "type": "dimension",
+        "description": "Gap xl e inset de seção.",
+        "attributes": {
+          "category": "spacing",
+          "fibonacci-step": 10,
+          "ideal-value": "25.88px",
+          "quantization-error": "+0.5%",
+          "structural": true
+        }
+      },
+      "42": {
+        "value": "42px",
+        "type": "dimension",
+        "description": "Espaçamento de seção sm.",
+        "attributes": {
+          "category": "spacing",
+          "fibonacci-step": 11,
+          "ideal-value": "41.88px",
+          "quantization-error": "+0.3%",
+          "structural": true
+        }
+      },
+      "68": {
+        "value": "68px",
+        "type": "dimension",
+        "description": "Espaçamento de seção md.",
+        "attributes": {
+          "category": "spacing",
+          "fibonacci-step": 12,
+          "ideal-value": "67.76px",
+          "quantization-error": "+0.4%",
+          "structural": true
+        }
+      },
+      "110": {
+        "value": "110px",
+        "type": "dimension",
+        "description": "Espaçamento macro.",
+        "attributes": {
+          "category": "spacing",
+          "fibonacci-step": 13,
+          "ideal-value": "109.65px",
+          "quantization-error": "+0.4%",
+          "structural": true
+        }
+      }
+    },
+    "text": {
+      "caption": {
+        "value": "clamp(0.656rem, 0.563rem + 0.277vi, 0.844rem)",
+        "type": "fontSize",
+        "description": "Caption fluido.",
+        "attributes": {
+          "min_px": 10.5,
+          "max_px": 13.5,
+          "ratio": 1.333
+        }
+      },
+      "sm": {
+        "value": "clamp(0.750rem, 0.670rem + 0.239vi, 0.875rem)",
+        "type": "fontSize",
+        "description": "Texto auxiliar pequeno."
+      },
+      "body": {
+        "value": "clamp(0.875rem, 0.696rem + 0.536vi, 1.125rem)",
+        "type": "fontSize",
+        "description": "Corpo de texto fluido.",
+        "attributes": {
+          "base_anchor_px": 16,
+          "mobile_min_px": 14,
+          "desktop_max_px": 18,
+          "anchor": true
+        }
+      },
+      "lead": {
+        "value": "clamp(1.169rem, 0.929rem + 0.714vi, 1.500rem)",
+        "type": "fontSize",
+        "description": "Lead / subtítulo."
+      },
+      "h3": {
+        "value": "clamp(1.400rem, 1.100rem + 0.893vi, 1.750rem)",
+        "type": "fontSize",
+        "description": "Heading nível 3."
+      },
+      "h2": {
+        "value": "clamp(1.556rem, 1.238rem + 0.952vi, 2.000rem)",
+        "type": "fontSize",
+        "description": "Heading nível 2."
+      },
+      "h1": {
+        "value": "clamp(2.075rem, 1.651rem + 1.270vi, 2.669rem)",
+        "type": "fontSize",
+        "description": "Heading nível 1."
+      },
+      "display": {
+        "value": "clamp(2.669rem, 2.100rem + 1.696vi, 3.375rem)",
+        "type": "fontSize",
+        "description": "Display / hero."
+      }
+    },
+    "leading": {
+      "display": {
+        "value": 1.1,
+        "type": "number"
+      },
+      "tight": {
+        "value": 1.382,
+        "type": "number"
+      },
+      "snug": {
+        "value": 1.5,
+        "type": "number"
+      },
+      "normal": {
+        "value": 1.618,
+        "type": "number"
+      },
+      "relaxed": {
+        "value": 2,
+        "type": "number"
+      },
+      "loose": {
+        "value": 2.236,
+        "type": "number"
+      },
+      "body_latin": {
+        "value": 1.618,
+        "type": "number"
+      },
+      "body_cjk": {
+        "value": 2,
+        "type": "number"
+      },
+      "body_arabic": {
+        "value": 2.2,
+        "type": "number"
+      },
+      "body_devanagari": {
+        "value": 2.4,
+        "type": "number"
+      }
+    },
+    "duration": {
+      "instant": {
+        "value": "57ms",
+        "type": "duration"
+      },
+      "fast": {
+        "value": "93ms",
+        "type": "duration"
+      },
+      "normal": {
+        "value": "150ms",
+        "type": "duration",
+        "attributes": {
+          "anchor": true
+        }
+      },
+      "slow": {
+        "value": "243ms",
+        "type": "duration"
+      },
+      "slower": {
+        "value": "393ms",
+        "type": "duration"
+      },
+      "slowest": {
+        "value": "635ms",
+        "type": "duration"
+      }
+    },
+    "easing": {
+      "harmonic": {
+        "value": "cubic-bezier(0.618, 0.000, 0.382, 1.000)",
+        "type": "cubicBezier"
+      },
+      "out_phi": {
+        "value": "cubic-bezier(0.000, 0.000, 0.382, 1.000)",
+        "type": "cubicBezier"
+      },
+      "in_phi": {
+        "value": "cubic-bezier(0.618, 0.000, 1.000, 1.000)",
+        "type": "cubicBezier"
+      },
+      "bounce": {
+        "value": "cubic-bezier(0.382, -0.236, 0.618, 1.236)",
+        "type": "cubicBezier"
+      }
+    },
+    "radius": {
+      "xs": {
+        "value": "2px",
+        "type": "dimension"
+      },
+      "sm": {
+        "value": "4px",
+        "type": "dimension"
+      },
+      "md": {
+        "value": "6px",
+        "type": "dimension"
+      },
+      "lg": {
+        "value": "10px",
+        "type": "dimension"
+      },
+      "xl": {
+        "value": "16px",
+        "type": "dimension"
+      },
+      "2xl": {
+        "value": "26px",
+        "type": "dimension"
+      },
+      "pill": {
+        "value": "9999px",
+        "type": "dimension"
+      }
+    },
+    "stroke": {
+      "hairline": {
+        "value": "0.5px",
+        "type": "dimension"
+      },
+      "thin": {
+        "value": "1px",
+        "type": "dimension"
+      },
+      "base": {
+        "value": "1.5px",
+        "type": "dimension"
+      },
+      "medium": {
+        "value": "2px",
+        "type": "dimension"
+      },
+      "thick": {
+        "value": "3px",
+        "type": "dimension"
+      },
+      "heavy": {
+        "value": "5px",
+        "type": "dimension"
+      },
+      "display": {
+        "value": "8px",
+        "type": "dimension"
+      }
+    },
+    "color": {
+      "surface_page": {
+        "value": "oklch(0.97 0.01 220)",
+        "type": "color"
+      },
+      "surface_card": {
+        "value": "oklch(0.92 0.01 220)",
+        "type": "color"
+      },
+      "surface_elevated": {
+        "value": "oklch(1.00 0.00 0)",
+        "type": "color"
+      },
+      "text_primary": {
+        "value": "oklch(0.15 0.02 220)",
+        "type": "color"
+      },
+      "text_secondary": {
+        "value": "oklch(0.35 0.02 220)",
+        "type": "color"
+      },
+      "text_muted": {
+        "value": "oklch(0.56 0.02 220)",
+        "type": "color"
+      },
+      "interactive": {
+        "value": "oklch(0.56 0.18 220)",
+        "type": "color"
+      },
+      "interactive_hover": {
+        "value": "oklch(0.47 0.20 220)",
+        "type": "color"
+      },
+      "interactive_active": {
+        "value": "oklch(0.35 0.22 220)",
+        "type": "color"
+      },
+      "focus_ring": {
+        "value": "oklch(0.65 0.16 220)",
+        "type": "color"
+      },
+      "status_error": {
+        "value": "oklch(0.56 0.22 29)",
+        "type": "color"
+      },
+      "status_success": {
+        "value": "oklch(0.56 0.18 145)",
+        "type": "color"
+      },
+      "status_warning": {
+        "value": "oklch(0.78 0.18 80)",
+        "type": "color"
+      },
+      "status_info": {
+        "value": "oklch(0.65 0.16 220)",
+        "type": "color"
+      },
+      "dark_surface_page": {
+        "value": "oklch(0.10 0.02 220)",
+        "type": "color"
+      },
+      "dark_surface_card": {
+        "value": "oklch(0.14 0.02 220)",
+        "type": "color"
+      },
+      "dark_text_primary": {
+        "value": "oklch(0.92 0.01 220)",
+        "type": "color"
+      },
+      "dark_text_secondary": {
+        "value": "oklch(0.75 0.01 220)",
+        "type": "color"
+      }
+    }
+  },
+  "semantics": {
+    "space": {
+      "inset_xs": {
+        "value": "{primitives.space.4.value}",
+        "type": "dimension"
+      },
+      "inset_sm": {
+        "value": "{primitives.space.6.value}",
+        "type": "dimension"
+      },
+      "inset_md": {
+        "value": "{primitives.space.10.value}",
+        "type": "dimension"
+      },
+      "inset_lg": {
+        "value": "{primitives.space.16.value}",
+        "type": "dimension"
+      },
+      "inset_xl": {
+        "value": "{primitives.space.26.value}",
+        "type": "dimension"
+      },
+      "gap_xs": {
+        "value": "{primitives.space.4.value}",
+        "type": "dimension"
+      },
+      "gap_sm": {
+        "value": "{primitives.space.6.value}",
+        "type": "dimension"
+      },
+      "gap_md": {
+        "value": "{primitives.space.10.value}",
+        "type": "dimension"
+      },
+      "gap_lg": {
+        "value": "{primitives.space.16.value}",
+        "type": "dimension"
+      },
+      "gap_xl": {
+        "value": "{primitives.space.26.value}",
+        "type": "dimension"
+      },
+      "section_sm": {
+        "value": "{primitives.space.42.value}",
+        "type": "dimension"
+      },
+      "section_md": {
+        "value": "{primitives.space.68.value}",
+        "type": "dimension"
+      },
+      "section_lg": {
+        "value": "{primitives.space.110.value}",
+        "type": "dimension"
+      }
+    },
+    "text": {
+      "caption": {
+        "value": "{primitives.text.caption.value}",
+        "type": "fontSize"
+      },
+      "sm": {
+        "value": "{primitives.text.sm.value}",
+        "type": "fontSize"
+      },
+      "body": {
+        "value": "{primitives.text.body.value}",
+        "type": "fontSize"
+      },
+      "lead": {
+        "value": "{primitives.text.lead.value}",
+        "type": "fontSize"
+      },
+      "h3": {
+        "value": "{primitives.text.h3.value}",
+        "type": "fontSize"
+      },
+      "h2": {
+        "value": "{primitives.text.h2.value}",
+        "type": "fontSize"
+      },
+      "h1": {
+        "value": "{primitives.text.h1.value}",
+        "type": "fontSize"
+      },
+      "display": {
+        "value": "{primitives.text.display.value}",
+        "type": "fontSize"
+      },
+      "primary": {
+        "value": "{primitives.color.text_primary.value}",
+        "type": "color"
+      },
+      "secondary": {
+        "value": "{primitives.color.text_secondary.value}",
+        "type": "color"
+      },
+      "muted": {
+        "value": "{primitives.color.text_muted.value}",
+        "type": "color"
+      },
+      "inverse": {
+        "value": "{primitives.color.dark_text_primary.value}",
+        "type": "color"
+      }
+    },
+    "leading": {
+      "heading_tight": {
+        "value": "{primitives.leading.tight.value}",
+        "type": "number"
+      },
+      "body": {
+        "value": "{primitives.leading.normal.value}",
+        "type": "number"
+      },
+      "ui_compact": {
+        "value": "{primitives.leading.snug.value}",
+        "type": "number"
+      }
+    },
+    "surface": {
+      "page": {
+        "value": "{primitives.color.surface_page.value}",
+        "type": "color"
+      },
+      "card": {
+        "value": "{primitives.color.surface_card.value}",
+        "type": "color"
+      },
+      "elevated": {
+        "value": "{primitives.color.surface_elevated.value}",
+        "type": "color"
+      },
+      "page_dark": {
+        "value": "{primitives.color.dark_surface_page.value}",
+        "type": "color"
+      },
+      "card_dark": {
+        "value": "{primitives.color.dark_surface_card.value}",
+        "type": "color"
+      }
+    },
+    "interactive": {
+      "default": {
+        "value": "{primitives.color.interactive.value}",
+        "type": "color"
+      },
+      "hover": {
+        "value": "{primitives.color.interactive_hover.value}",
+        "type": "color"
+      },
+      "active": {
+        "value": "{primitives.color.interactive_active.value}",
+        "type": "color"
+      },
+      "focus_ring": {
+        "value": "{primitives.color.focus_ring.value}",
+        "type": "color"
+      }
+    },
+    "status": {
+      "error": {
+        "value": "{primitives.color.status_error.value}",
+        "type": "color"
+      },
+      "success": {
+        "value": "{primitives.color.status_success.value}",
+        "type": "color"
+      },
+      "warning": {
+        "value": "{primitives.color.status_warning.value}",
+        "type": "color"
+      },
+      "info": {
+        "value": "{primitives.color.status_info.value}",
+        "type": "color"
+      }
+    },
+    "motion": {
+      "instant": {
+        "value": "{primitives.duration.instant.value}",
+        "type": "duration"
+      },
+      "fast": {
+        "value": "{primitives.duration.fast.value}",
+        "type": "duration"
+      },
+      "normal": {
+        "value": "{primitives.duration.normal.value}",
+        "type": "duration"
+      },
+      "slow": {
+        "value": "{primitives.duration.slow.value}",
+        "type": "duration"
+      },
+      "slower": {
+        "value": "{primitives.duration.slower.value}",
+        "type": "duration"
+      },
+      "slowest": {
+        "value": "{primitives.duration.slowest.value}",
+        "type": "duration"
+      },
+      "ease_standard": {
+        "value": "{primitives.easing.harmonic.value}",
+        "type": "cubicBezier"
+      },
+      "ease_enter": {
+        "value": "{primitives.easing.out_phi.value}",
+        "type": "cubicBezier"
+      },
+      "ease_exit": {
+        "value": "{primitives.easing.in_phi.value}",
+        "type": "cubicBezier"
+      }
+    },
+    "shape": {
+      "radius_xs": {
+        "value": "{primitives.radius.xs.value}",
+        "type": "dimension"
+      },
+      "radius_sm": {
+        "value": "{primitives.radius.sm.value}",
+        "type": "dimension"
+      },
+      "radius_md": {
+        "value": "{primitives.radius.md.value}",
+        "type": "dimension"
+      },
+      "radius_lg": {
+        "value": "{primitives.radius.lg.value}",
+        "type": "dimension"
+      },
+      "radius_xl": {
+        "value": "{primitives.radius.xl.value}",
+        "type": "dimension"
+      },
+      "stroke_default": {
+        "value": "{primitives.stroke.thin.value}",
+        "type": "dimension"
+      },
+      "stroke_focus": {
+        "value": "{primitives.stroke.medium.value}",
+        "type": "dimension"
+      }
+    }
+  },
+  "components": {
+    "button": {
+      "padding_inline": {
+        "value": "{semantics.space.inset_md.value}",
+        "type": "dimension"
+      },
+      "padding_block": {
+        "value": "{semantics.space.inset_sm.value}",
+        "type": "dimension"
+      },
+      "gap": {
+        "value": "{semantics.space.gap_sm.value}",
+        "type": "dimension"
+      },
+      "font_size": {
+        "value": "{semantics.text.body.value}",
+        "type": "fontSize"
+      },
+      "line_height": {
+        "value": "{semantics.leading.ui_compact.value}",
+        "type": "number"
+      },
+      "radius": {
+        "value": "{semantics.shape.radius_md.value}",
+        "type": "dimension"
+      },
+      "bg": {
+        "value": "{semantics.interactive.default.value}",
+        "type": "color"
+      },
+      "bg_hover": {
+        "value": "{semantics.interactive.hover.value}",
+        "type": "color"
+      },
+      "bg_active": {
+        "value": "{semantics.interactive.active.value}",
+        "type": "color"
+      },
+      "text": {
+        "value": "{semantics.text.inverse.value}",
+        "type": "color"
+      },
+      "focus_ring_color": {
+        "value": "{semantics.interactive.focus_ring.value}",
+        "type": "color"
+      },
+      "focus_ring_width": {
+        "value": "{semantics.shape.stroke_focus.value}",
+        "type": "dimension"
+      },
+      "transition_duration": {
+        "value": "{semantics.motion.fast.value}",
+        "type": "duration"
+      },
+      "transition_easing": {
+        "value": "{semantics.motion.ease_standard.value}",
+        "type": "cubicBezier"
+      }
+    },
+    "card": {
+      "padding": {
+        "value": "{semantics.space.inset_lg.value}",
+        "type": "dimension"
+      },
+      "gap": {
+        "value": "{semantics.space.gap_md.value}",
+        "type": "dimension"
+      },
+      "radius": {
+        "value": "{semantics.shape.radius_lg.value}",
+        "type": "dimension"
+      },
+      "background": {
+        "value": "{semantics.surface.card.value}",
+        "type": "color"
+      },
+      "border_width": {
+        "value": "{semantics.shape.stroke_default.value}",
+        "type": "dimension"
+      },
+      "title_size": {
+        "value": "{semantics.text.h3.value}",
+        "type": "fontSize"
+      },
+      "body_size": {
+        "value": "{semantics.text.body.value}",
+        "type": "fontSize"
+      }
+    },
+    "input": {
+      "padding_inline": {
+        "value": "{semantics.space.inset_md.value}",
+        "type": "dimension"
+      },
+      "padding_block": {
+        "value": "{semantics.space.inset_sm.value}",
+        "type": "dimension"
+      },
+      "radius": {
+        "value": "{semantics.shape.radius_md.value}",
+        "type": "dimension"
+      },
+      "border_width": {
+        "value": "{semantics.shape.stroke_default.value}",
+        "type": "dimension"
+      },
+      "text_size": {
+        "value": "{semantics.text.body.value}",
+        "type": "fontSize"
+      },
+      "text_color": {
+        "value": "{semantics.text.primary.value}",
+        "type": "color"
+      },
+      "placeholder_color": {
+        "value": "{semantics.text.muted.value}",
+        "type": "color"
+      },
+      "focus_ring_color": {
+        "value": "{semantics.interactive.focus_ring.value}",
+        "type": "color"
+      }
+    },
+    "modal": {
+      "padding": {
+        "value": "{semantics.space.inset_xl.value}",
+        "type": "dimension"
+      },
+      "gap": {
+        "value": "{semantics.space.gap_lg.value}",
+        "type": "dimension"
+      },
+      "radius": {
+        "value": "{semantics.shape.radius_xl.value}",
+        "type": "dimension"
+      },
+      "background": {
+        "value": "{semantics.surface.elevated.value}",
+        "type": "color"
+      },
+      "enter_duration": {
+        "value": "{semantics.motion.slow.value}",
+        "type": "duration"
+      },
+      "exit_duration": {
+        "value": "{semantics.motion.normal.value}",
+        "type": "duration"
+      },
+      "enter_easing": {
+        "value": "{semantics.motion.ease_enter.value}",
+        "type": "cubicBezier"
+      },
+      "exit_easing": {
+        "value": "{semantics.motion.ease_exit.value}",
+        "type": "cubicBezier"
+      }
+    }
+  }
+}

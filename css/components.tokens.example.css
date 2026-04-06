@@ -1,0 +1,8 @@
+:root {
+  /* Component contract mapped from semantics/primitives */
+  --button-primary-bg: var(--surface-panel);
+  --button-primary-text: var(--text-primary);
+  --button-primary-radius: var(--radius-md);
+  --button-primary-padding-inline: var(--space-inset-md);
+  --button-primary-padding-block: var(--space-gap-sm);
+}

@@ -1,0 +1,178 @@
+:root {
+  /* primitives: spacing */
+  --space-2: 2px;
+  --space-3: 3px;
+  --space-5: 5px;
+  --space-9: 9px;
+  --space-14: 14px;
+  --space-23: 23px;
+  --space-37: 37px;
+  --space-59: 59px;
+  --space-96: 96px;
+
+  /* primitives: typography */
+  --text-caption: 12px;
+  --text-sm: 13px;
+  --text-body: 16px;
+  --text-lead: 18px;
+  --text-h3: 20px;
+  --text-h2: 25px;
+  --text-h1: 31px;
+  --text-display: 39px;
+
+  /* primitives: leading */
+  --leading-display: 1.1;
+  --leading-heading: 1.2;
+  --leading-body: 1.5;
+  --leading-compact: 1.35;
+
+  /* primitives: motion */
+  --duration-instant: 54ms;
+  --duration-fast: 87ms;
+  --duration-normal: 140ms;
+  --duration-slow: 227ms;
+  --duration-slower: 367ms;
+  --duration-slowest: 594ms;
+
+  --ease-harmonic: cubic-bezier(0.618, 0, 0.382, 1);
+  --ease-out-phi: cubic-bezier(0, 0, 0.382, 1);
+  --ease-in-phi: cubic-bezier(0.618, 0, 1, 1);
+
+  /* primitives: shape */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-xl: 16px;
+  --radius-pill: 9999px;
+
+  --stroke-thin: 1px;
+  --stroke-base: 1.5px;
+  --stroke-medium: 2px;
+  --stroke-thick: 3px;
+
+  /* primitives: color */
+  --color-surface-page: oklch(0.96 0.008 250);
+  --color-surface-panel: oklch(0.99 0.004 250);
+  --color-surface-card: oklch(0.985 0.006 250);
+  --color-surface-alt: oklch(0.92 0.015 235);
+  --color-text-primary: oklch(0.22 0.02 255);
+  --color-text-secondary: oklch(0.45 0.018 248);
+  --color-text-inverse: oklch(0.98 0.004 250);
+  --color-interactive-primary: oklch(0.46 0.13 222);
+  --color-interactive-primary-hover: oklch(0.42 0.15 222);
+  --color-interactive-primary-active: oklch(0.38 0.16 222);
+  --color-focus-ring: oklch(0.58 0.14 222);
+  --color-accent-cyan: oklch(0.63 0.12 195);
+  --color-status-success: oklch(0.47 0.12 152);
+  --color-status-warning: oklch(0.5 0.11 85);
+  --color-status-error: oklch(0.46 0.17 28);
+
+  /* semantics: spacing */
+  --space-inset-xs: var(--space-3);
+  --space-inset-sm: var(--space-5);
+  --space-inset-md: var(--space-9);
+  --space-inset-lg: var(--space-14);
+  --space-inset-xl: var(--space-23);
+  --space-gap-xs: var(--space-3);
+  --space-gap-sm: var(--space-5);
+  --space-gap-md: var(--space-9);
+  --space-gap-lg: var(--space-14);
+  --space-gap-xl: var(--space-23);
+  --space-section-sm: var(--space-37);
+  --space-section-md: var(--space-59);
+  --space-section-lg: var(--space-96);
+
+  /* semantics: text and leading */
+  --text-role-caption: var(--text-caption);
+  --text-role-sm: var(--text-sm);
+  --text-role-body: var(--text-body);
+  --text-role-lead: var(--text-lead);
+  --text-role-h3: var(--text-h3);
+  --text-role-h2: var(--text-h2);
+  --text-role-h1: var(--text-h1);
+  --text-role-display: var(--text-display);
+  --text-role-primary: var(--color-text-primary);
+  --text-role-secondary: var(--color-text-secondary);
+  --text-role-inverse: var(--color-text-inverse);
+
+  --leading-role-display: var(--leading-display);
+  --leading-role-heading: var(--leading-heading);
+  --leading-role-body: var(--leading-body);
+  --leading-role-compact: var(--leading-compact);
+
+  /* semantics: surfaces and interaction */
+  --surface-page: var(--color-surface-page);
+  --surface-panel: var(--color-surface-panel);
+  --surface-card: var(--color-surface-card);
+  --surface-alt: var(--color-surface-alt);
+
+  --interactive-primary: var(--color-interactive-primary);
+  --interactive-primary-hover: var(--color-interactive-primary-hover);
+  --interactive-primary-active: var(--color-interactive-primary-active);
+  --interactive-focus-ring: var(--color-focus-ring);
+  --interactive-accent: var(--color-accent-cyan);
+
+  /* semantics: motion and shape */
+  --motion-instant: var(--duration-instant);
+  --motion-fast: var(--duration-fast);
+  --motion-normal: var(--duration-normal);
+  --motion-slow: var(--duration-slow);
+  --motion-ease-standard: var(--ease-harmonic);
+  --motion-ease-enter: var(--ease-out-phi);
+  --motion-ease-exit: var(--ease-in-phi);
+
+  --shape-radius-sm: var(--radius-sm);
+  --shape-radius-md: var(--radius-md);
+  --shape-radius-lg: var(--radius-lg);
+  --shape-radius-xl: var(--radius-xl);
+  --shape-stroke-default: var(--stroke-base);
+  --shape-stroke-focus: var(--stroke-medium);
+
+  /* component tokens */
+  --button-primary-padding-inline: var(--space-inset-md);
+  --button-primary-padding-block: var(--space-inset-sm);
+  --button-primary-font-size: var(--text-role-sm);
+  --button-primary-line-height: var(--leading-role-compact);
+  --button-primary-radius: var(--shape-radius-md);
+  --button-primary-bg: var(--interactive-primary);
+  --button-primary-bg-hover: var(--interactive-primary-hover);
+  --button-primary-bg-active: var(--interactive-primary-active);
+  --button-primary-text: var(--text-role-inverse);
+  --button-primary-focus-ring-color: var(--interactive-focus-ring);
+  --button-primary-focus-ring-width: var(--shape-stroke-focus);
+  --button-primary-transition-duration: var(--motion-fast);
+  --button-primary-transition-easing: var(--motion-ease-standard);
+
+  --card-stat-padding: var(--space-inset-lg);
+  --card-stat-gap: var(--space-gap-sm);
+  --card-stat-radius: var(--shape-radius-lg);
+  --card-stat-bg: var(--surface-card);
+  --card-stat-border-width: var(--shape-stroke-default);
+  --card-stat-title-size: var(--text-role-sm);
+  --card-stat-value-size: var(--text-role-h2);
+
+  --nav-item-padding-inline: var(--space-inset-md);
+  --nav-item-padding-block: var(--space-inset-sm);
+  --nav-item-radius: var(--shape-radius-md);
+  --nav-item-text-size: var(--text-role-sm);
+  --nav-item-text-default: var(--text-role-secondary);
+  --nav-item-text-active: var(--text-role-primary);
+  --nav-item-bg-active: var(--surface-alt);
+
+  --input-search-padding-inline: var(--space-inset-md);
+  --input-search-padding-block: var(--space-inset-sm);
+  --input-search-radius: var(--shape-radius-md);
+  --input-search-border-width: var(--shape-stroke-default);
+  --input-search-text-size: var(--text-role-sm);
+  --input-search-text-color: var(--text-role-primary);
+  --input-search-placeholder-color: var(--text-role-secondary);
+  --input-search-focus-ring-color: var(--interactive-focus-ring);
+  --input-search-bg: var(--surface-panel);
+
+  --table-row-padding-block: var(--space-inset-sm);
+  --table-row-border-width: var(--shape-stroke-default);
+  --table-row-bg: var(--surface-card);
+  --table-row-bg-hover: var(--surface-alt);
+  --table-row-text-size: var(--text-role-sm);
+}

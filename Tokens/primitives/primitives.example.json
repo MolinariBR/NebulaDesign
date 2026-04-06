@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "layer": "primitives",
+    "purpose": "Template de referência para tokens primitivos",
+    "note": "Não é saída final de projeto; ajuste conforme âncoras do projeto alvo."
+  },
+  "primitives": {
+    "space": {
+      "4": { "value": "4px", "type": "dimension" },
+      "8": { "value": "8px", "type": "dimension" },
+      "16": { "value": "16px", "type": "dimension" }
+    },
+    "color": {
+      "neutral.900": { "value": "#0f172a", "type": "color" },
+      "neutral.0": { "value": "#ffffff", "type": "color" }
+    },
+    "radius": {
+      "sm": { "value": "4px", "type": "dimension" },
+      "md": { "value": "8px", "type": "dimension" }
+    }
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "name": "Nebula Mobile App Example",
+    "version": "0.1.0",
+    "framework": "Nebula Design",
+    "framework_version": "4.3",
+    "description": "Instanciacao do framework para validar o metodo em um mobile app real.",
+    "generated_from": {
+      "base_font_px": 17,
+      "type_ratio": 1.2,
+      "space_anchor": {
+        "fibonacci-step": 8,
+        "fibonacci_value": 21,
+        "base_space_px": 12,
+        "formula": "F(n) x 12/21"
+      },
+      "base_duration_ms": 170,
+      "brand_hue_deg": 214,
+      "radius_unit_px": 3,
+      "shadow_y_unit_px": 2,
+      "color_space": "oklch"
+    }
+  },
+  "components": {
+    "button_primary": {
+      "padding_inline": {
+        "value": "{semantics.space.inset_lg.value}",
+        "type": "dimension"
+      },
+      "padding_block": {
+        "value": "{semantics.space.inset_md.value}",
+        "type": "dimension"
+      },
+      "font_size": {
+        "value": "{semantics.text.body.value}",
+        "type": "fontSize"
+      },
+      "line_height": {
+        "value": "{semantics.leading.compact.value}",
+        "type": "number"
+      },
+      "radius": {
+        "value": "{semantics.shape.radius_md.value}",
+        "type": "dimension"
+      },
+      "bg": {
+        "value": "{semantics.interactive.primary.value}",
+        "type": "color"
+      },
+      "bg_hover": {
+        "value": "{semantics.interactive.primary_hover.value}",
+        "type": "color"
+      },
+      "bg_active": {
+        "value": "{semantics.interactive.primary_active.value}",
+        "type": "color"
+      },
+      "text": {
+        "value": "{semantics.text.inverse.value}",
+        "type": "color"
+      },
+      "focus_ring_color": {
+        "value": "{semantics.interactive.focus_ring.value}",
+        "type": "color"
+      },
+      "focus_ring_width": {
+        "value": "{semantics.shape.stroke_focus.value}",
+        "type": "dimension"
+      },
+      "transition_duration": {
+        "value": "{semantics.motion.fast.value}",
+        "type": "duration"
+      },
+      "transition_easing": {
+        "value": "{semantics.motion.ease_standard.value}",
+        "type": "cubicBezier"
+      }
+    },
+    "card_task": {
+      "padding": {
+        "value": "{semantics.space.inset_lg.value}",
+        "type": "dimension"
+      },
+      "gap": {
+        "value": "{semantics.space.gap_sm.value}",
+        "type": "dimension"
+      },
+      "radius": {
+        "value": "{semantics.shape.radius_lg.value}",
+        "type": "dimension"
+      },
+      "background": {
+        "value": "{semantics.surface.card.value}",
+        "type": "color"
+      },
+      "border_width": {
+        "value": "{semantics.shape.stroke_default.value}",
+        "type": "dimension"
+      },
+      "title_size": {
+        "value": "{semantics.text.body.value}",
+        "type": "fontSize"
+      },
+      "meta_size": {
+        "value": "{semantics.text.sm.value}",
+        "type": "fontSize"
+      }
+    },
+    "input_search": {
+      "padding_inline": {
+        "value": "{semantics.space.inset_lg.value}",
+        "type": "dimension"
+      },
+      "padding_block": {
+        "value": "{semantics.space.inset_md.value}",
+        "type": "dimension"
+      },
+      "radius": {
+        "value": "{semantics.shape.radius_md.value}",
+        "type": "dimension"
+      },
+      "border_width": {
+        "value": "{semantics.shape.stroke_default.value}",
+        "type": "dimension"
+      },
+      "text_size": {
+        "value": "{semantics.text.body.value}",
+        "type": "fontSize"
+      },
+      "text_color": {
+        "value": "{semantics.text.primary.value}",
+        "type": "color"
+      },
+      "placeholder_color": {
+        "value": "{semantics.text.secondary.value}",
+        "type": "color"
+      },
+      "focus_ring_color": {
+        "value": "{semantics.interactive.focus_ring.value}",
+        "type": "color"
+      },
+      "background": {
+        "value": "{semantics.surface.panel.value}",
+        "type": "color"
+      }
+    },
+    "tab_item": {
+      "padding_inline": {
+        "value": "{semantics.space.inset_md.value}",
+        "type": "dimension"
+      },
+      "padding_block": {
+        "value": "{semantics.space.inset_sm.value}",
+        "type": "dimension"
+      },
+      "radius": {
+        "value": "{semantics.shape.radius_md.value}",
+        "type": "dimension"
+      },
+      "text_size": {
+        "value": "{semantics.text.caption.value}",
+        "type": "fontSize"
+      },
+      "text_default": {
+        "value": "{semantics.text.secondary.value}",
+        "type": "color"
+      },
+      "text_active": {
+        "value": "{semantics.text.primary.value}",
+        "type": "color"
+      },
+      "bg_active": {
+        "value": "{semantics.surface.alt.value}",
+        "type": "color"
+      }
+    },
+    "chip_status": {
+      "padding_inline": {
+        "value": "{semantics.space.inset_sm.value}",
+        "type": "dimension"
+      },
+      "padding_block": {
+        "value": "{semantics.space.inset_xs.value}",
+        "type": "dimension"
+      },
+      "radius": {
+        "value": "{primitives.radius.pill.value}",
+        "type": "dimension"
+      },
+      "text_size": {
+        "value": "{semantics.text.caption.value}",
+        "type": "fontSize"
+      }
+    },
+    "fab_action": {
+      "size": {
+        "value": "{semantics.space.section_sm.value}",
+        "type": "dimension"
+      },
+      "icon_size": {
+        "value": "{semantics.text.h3.value}",
+        "type": "fontSize"
+      },
+      "radius": {
+        "value": "{primitives.radius.pill.value}",
+        "type": "dimension"
+      },
+      "bg": {
+        "value": "{semantics.interactive.accent.value}",
+        "type": "color"
+      },
+      "text": {
+        "value": "{semantics.text.inverse.value}",
+        "type": "color"
+      }
+    }
+  }
+}

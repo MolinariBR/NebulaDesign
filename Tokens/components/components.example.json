@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "layer": "components",
+    "purpose": "Template de referência para tokens de componente",
+    "note": "Mapeia semânticos para contratos de componentes."
+  },
+  "components": {
+    "button": {
+      "primary": {
+        "bg": { "value": "{semantics.surface.panel}", "type": "color" },
+        "text": { "value": "{semantics.text.primary}", "type": "color" },
+        "radius": { "value": "{primitives.radius.md}", "type": "dimension" },
+        "padding-inline": { "value": "{semantics.space.inset.md}", "type": "dimension" },
+        "padding-block": { "value": "{semantics.space.gap.sm}", "type": "dimension" }
+      }
+    }
+  }
+}

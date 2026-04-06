@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nebula SaaS Dashboard Example</title>
+    <meta
+      name="description"
+      content="Exemplo de dashboard SaaS para validar o framework Nebula Design em interface operacional real."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navegacao lateral">
+        <div class="brand-block">
+          <p class="brand-kicker">Nebula Ops</p>
+          <h2>Control Hub</h2>
+          <p>Visao unica de receita, ativacao e risco operacional.</p>
+        </div>
+
+        <nav class="nav-menu">
+          <a class="is-active" href="#">Resumo</a>
+          <a href="#">Receita</a>
+          <a href="#">Clientes</a>
+          <a href="#">Suporte</a>
+          <a href="#">Configuracoes</a>
+        </nav>
+
+        <div class="sidebar-note">
+          <p>Meta trimestral</p>
+          <strong>R$ 2.4M</strong>
+          <span>84% concluido</span>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">SaaS Dashboard Example</p>
+            <h1>Painel operacional em tempo quase real</h1>
+          </div>
+
+          <div class="topbar-actions">
+            <form class="search-form" action="#" method="get">
+              <label class="sr-only" for="search">Buscar cliente</label>
+              <input id="search" name="search" type="search" placeholder="Buscar cliente ou ticket" />
+            </form>
+            <button class="btn-ghost" type="button">Exportar CSV</button>
+            <button class="btn-primary" type="button">Novo relatorio</button>
+          </div>
+        </header>
+
+        <section class="metrics" aria-label="Indicadores principais">
+          <article class="stat-card fade-up">
+            <p>MRR atual</p>
+            <strong>R$ 812k</strong>
+            <span class="positive">+6.8% vs mes anterior</span>
+          </article>
+
+          <article class="stat-card fade-up delay-1">
+            <p>Churn mensal</p>
+            <strong>1.9%</strong>
+            <span class="positive">-0.4pp</span>
+          </article>
+
+          <article class="stat-card fade-up delay-2">
+            <p>Tickets criticos</p>
+            <strong>14</strong>
+            <span class="warning">3 aguardando engenharia</span>
+          </article>
+
+          <article class="stat-card fade-up delay-3">
+            <p>Ativacao em 7 dias</p>
+            <strong>73%</strong>
+            <span class="positive">+5pp apos onboarding novo</span>
+          </article>
+        </section>
+
+        <section class="content-grid">
+          <article class="chart-card fade-up" aria-label="Receita semanal">
+            <div class="card-head">
+              <h2>Receita semanal</h2>
+              <p>Ultimas 8 semanas</p>
+            </div>
+            <div class="bar-chart" role="img" aria-label="Barras de receita por semana">
+              <span style="--bar-h: 41%"></span>
+              <span style="--bar-h: 53%"></span>
+              <span style="--bar-h: 49%"></span>
+              <span style="--bar-h: 62%"></span>
+              <span style="--bar-h: 58%"></span>
+              <span style="--bar-h: 69%"></span>
+              <span style="--bar-h: 78%"></span>
+              <span style="--bar-h: 73%"></span>
+            </div>
+          </article>
+
+          <article class="activity-card fade-up delay-1" aria-label="Atividades do time">
+            <div class="card-head">
+              <h2>Fila de acoes</h2>
+              <p>Prioridade das proximas 24h</p>
+            </div>
+            <ul>
+              <li>
+                <span class="badge urgent">Urgente</span>
+                3 renovacoes enterprise para revisao juridica
+              </li>
+              <li>
+                <span class="badge normal">Normal</span>
+                Ajustar regra de roteamento no onboarding self-serve
+              </li>
+              <li>
+                <span class="badge normal">Normal</span>
+                Revisar playbook de churn para contas SMB
+              </li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="table-card fade-up delay-2" aria-label="Contas com maior risco">
+          <div class="card-head">
+            <h2>Contas em risco</h2>
+            <p>Clientes com queda de uso nas ultimas 2 semanas</p>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th>Conta</th>
+                <th>Plano</th>
+                <th>Uso</th>
+                <th>Saude</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Atlas Tech</td>
+                <td>Growth</td>
+                <td>-23%</td>
+                <td><span class="pill risk">Risco medio</span></td>
+              </tr>
+              <tr>
+                <td>Solace Data</td>
+                <td>Scale</td>
+                <td>-31%</td>
+                <td><span class="pill critical">Risco alto</span></td>
+              </tr>
+              <tr>
+                <td>Nova Fiber</td>
+                <td>Starter</td>
+                <td>-18%</td>
+                <td><span class="pill risk">Risco medio</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
